@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game Application</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-brain"></i>
+            QuizMaster
+        </div>
+
+        <button id="restartBtn">
+            Restart Quiz
+        </button>
+    </nav>
+
+    <!-- Quiz Section -->
+
+    <div class="quiz-container">
+
+        <h1>Quiz Game</h1>
+
+        <div class="progress">
+            Question <span id="currentQuestion">1</span>/5
+        </div>
+
+        <div class="question-card">
+
+            <h2 id="question">
+                Loading...
+            </h2>
+
+            <div id="options" class="options"></div>
+
+            <button id="nextBtn">
+                Next Question
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
